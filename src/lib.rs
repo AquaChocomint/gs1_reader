@@ -230,21 +230,21 @@ mod tests {
     #[test]
     fn test_selbex () {
         println!("Test: Selbex");
-        let result = decode_gs1_from_file("samples/selbex.jpg").unwrap();
+        let result = decode_gs1_from_file("sample/selbex.jpg").unwrap();
         // println!("{:?}", result);
         assert!(result.text == "0104987699458939".to_string());
     }
 
     #[test]
     fn test_loxoprofen_tape () {
-        let result = decode_gs1_from_file("samples/loxoprofen_tape.jpg").unwrap();
+        let result = decode_gs1_from_file("sample/loxoprofen_tape.jpg").unwrap();
         assert!(result.text == "0104987042357612".to_string());
     }
 
     #[test]
     fn test_loxoprofen_tablet () {
         println!("Test: Loxoprofen Na Tablet (Sawai)");
-        let result = decode_gs1_from_file("samples/loxoprofen_tablet.jpg").unwrap();
+        let result = decode_gs1_from_file("sample/loxoprofen_tablet.jpg").unwrap();
         assert!(result.text == "0104987080989356".to_string());
     }
 }

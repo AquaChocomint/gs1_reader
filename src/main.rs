@@ -1,4 +1,4 @@
-use gs1::decode_gs1_from_file;
+use gs1_reader::decode_gs1_from_file;
 use std::{env, process};
 
 fn main() {
